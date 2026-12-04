@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Fetches the current price.
 
 #### Params
-
 - **String** `currency`: The currency. If not provided, the Bitcoin price will be fetched in different currencies.
 - **Function** `cb`: The callback function.
 
@@ -17,7 +16,6 @@ Fetches the current price.
 Fetches the Bitcoin prices from the past.
 
 #### Params
-
 - **Object** `opts`: An object containing the following fields:
    - `index` (String): `[USD/CNY]` The index to return data for. Defaults
       to USD.
